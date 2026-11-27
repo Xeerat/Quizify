@@ -1,0 +1,42 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0; width: 340px; color: #202431; background: #f7f8fc;
+  font: 14px/1.45 Arial, sans-serif;
+}
+.app { padding: 18px; }
+header { display: flex; align-items: center; gap: 11px; margin-bottom: 18px; }
+.logo {
+  width: 42px; height: 42px; display: grid; place-items: center;
+  border-radius: 12px; background: #6658e8; color: white;
+  font-size: 23px; font-weight: 800;
+}
+h1 { margin: 0; font-size: 21px; }
+.subtitle, .hint, .footer { margin: 2px 0 0; color: #73798b; font-size: 12px; }
+.settings {
+  padding: 13px; background: white; border: 1px solid #e6e8f0;
+  border-radius: 12px; margin-bottom: 14px;
+}
+label { display: block; font-weight: 700; margin-bottom: 7px; }
+.key-row { display: flex; gap: 7px; }
+input {
+  min-width: 0; flex: 1; padding: 10px; border: 1px solid #dfe2ec;
+  border-radius: 8px; outline: none;
+}
+input:focus { border-color: #7669ed; }
+button {
+  border: 0; border-radius: 8px; padding: 11px 13px;
+  font-weight: 700; cursor: pointer;
+}
+button:disabled { opacity: .55; cursor: wait; }
+.primary { background: #6658e8; color: white; }
+.secondary { background: #eeeff6; color: #34384a; }
+.small { padding: 8px 9px; font-size: 12px; }
+.full { width: 100%; margin-top: 9px; }
+.hint { margin-top: 8px; }
+.actions { display: grid; gap: 2px; }
+.status {
+  min-height: 38px; margin: 13px 0 0; padding: 9px 10px;
+  color: #53596b; background: #eeeff6; border-radius: 8px; font-size: 12px;
+}
+.status.error { color: #a12e39; background: #fff0f1; }
+.footer { text-align: center; margin-top: 13px; }

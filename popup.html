@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quizify</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div class="logo">Q</div>
+      <div>
+        <h1>Quizify</h1>
+        <p class="subtitle">Преврати чтение в обучение</p>
+      </div>
+    </header>
+
+    <section class="settings">
+      <label for="apiKey">OpenRouter API key</label>
+      <div class="key-row">
+        <input id="apiKey" type="password" placeholder="sk-or-v1-..." autocomplete="off">
+        <button id="toggleKey" class="secondary small" type="button">Показать</button>
+      </div>
+      <button id="saveKey" class="secondary full" type="button">Сохранить ключ</button>
+      <p class="hint">Ключ хранится локально в chrome.storage.local.</p>
+    </section>
+
+    <section class="actions">
+      <button id="generate" class="primary full" type="button">Создать тест по странице</button>
+    </section>
+
+    <p id="status" class="status" role="status">Готов к работе.</p>
+    <p class="footer">Модель: Llama 3.3 70B · OpenRouter</p>
+  </main>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>
